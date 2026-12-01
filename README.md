@@ -22,10 +22,10 @@ Passionate Computer Science teacher with 20+ years of experience in technology, 
 <h2 align="center">🌐 Let's Connect & Collaborate!</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-USERNAME">
+  <a href="https://www.linkedin.com/in/muna-alzamer-53b9b3171">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://www.instagram.com/YOUR-USERNAME">
+  <a href="(https://www.instagram.com/monaalzamer?lqvp=MTVicnpscjN0cHhoeA==)">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
   <a href="https://www.youtube.com/@YOUR-CHANNEL">
