@@ -28,7 +28,7 @@ Passionate Computer Science teacher with 20+ years of experience in technology, 
   <a href="https://www.instagram.com/monaalzamer">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="https://www.youtube.com/@Yblueshadowcomputer2022">
+  <a href="https://www.youtube.com/@blueshadowcomputer2022">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
   </a>
   <a href="https://www.facebook.com/share/1DfuasWodt/">
