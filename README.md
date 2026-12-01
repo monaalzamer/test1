@@ -1,4 +1,18 @@
+Hi, I am Muna Alzamer
 
+💻 Computer Science Educator | Python programmer
+
+Passionate Computer Science teacher with 20+ years of experience in technology, programming, and digital innovation.
+
+🚀 Skilled in Python, Visual Basic, Web Development, WordPress, Artificial Intelligence, and Machine Learning.
+
+🎨 Experienced in Graphic Design, Canva, Photoshop, Video Editing, and creating engaging digital content.
+
+🤖 Exploring AI-powered solutions and innovative projects that combine creativity with technology.
+
+🌟 Dedicated to sharing knowledge, developing creative solutions, and inspiring the next generation of digital innovators.
+
+**Code • Create • Innovate • Inspire**
 
 
 
